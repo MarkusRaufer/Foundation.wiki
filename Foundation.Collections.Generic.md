@@ -89,7 +89,7 @@ Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
 Extends `IEnumerable<T>` with ***LINQ*** like events.
 
-### EnumerableEx
+### [EnumerableEx](Foundation.Collections.Generic.EnumerableEx)
 
 Extends static Enumerable with ***LINQ*** like functionalities.
 
