@@ -391,7 +391,7 @@ Returns first item as Option. If the list is empty None is returned.
 ```csharp
 var items = Enumerable.Empty<int>();
 
-var optional = items.FirstAsOpt();
+var optional = items.FirstAsOption();
 
 // item exists.
 if(optional.TryGet(out var value))
