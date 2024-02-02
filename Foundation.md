@@ -351,7 +351,7 @@ An entity identifier.
 {
   var transactionId = Id.New(Guid.NewGuid());
 
-  var invoiceNumber = Id.New<Invoice>("294-5220381-3931160");
+  var invoiceNumber = Id.New("294-5220381-3931160");
 }
 
 // example Id considering the EntityType
