@@ -333,7 +333,7 @@ var hashCode = HashCode.FromHashCode(hashcode1, hashcode2, ...);
 var hashCode = HashCode.FromObject(obj1, obj2, ...);
 
 // example 3
-var hashCode = HashCode.CreateBuilder();
+var hashCode = HashCode.CreateBuilder()
                        .AddObject(obj1, obj2, ...)
                        .AddHashCode(hc1, hc2, ...)
                        .AddObjects(objects)         // list of objects
