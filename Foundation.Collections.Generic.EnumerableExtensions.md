@@ -929,28 +929,6 @@ Calls action on each element.
 }
 ```
 
-## OnFirst, OnLast
-
-* OnFirst calls action on first item.
-* OnLast calls action on last item.
-
-```csharp
-
-// example
-
-var numbers = Enumerable.Range(1, 5);
-var sb = new StringBuilder();
-
-foreach(var number in numbers.OnFirst(() => sb.Append("("))
-                             .AfterEach(() => sb.Append(", "))
-                             .OnLast(() => sb.Append(")"))
-{
-    sb.Append(number);
-}
-
-var str = sb.ToString(); // str == "(1, 2, 3, 4, 5)"
-```
-
 ## Pairs
 
 Returns adjacent items as tuples.
