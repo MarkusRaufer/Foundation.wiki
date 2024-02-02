@@ -622,7 +622,7 @@ var hasState = oneOf.TryGet(out string? fruit) // oneOf == "orange"
 ```
 ## Option
   
-Option can be Some or None. This should be used to get rid of null and can be used with reference types and value types.
+Option represents an optional value that can be Some or None. This should be used to get rid of null and can be used with reference types and value types.
 
 - **==**
 Can be used to compare two options ot an option and a value.
