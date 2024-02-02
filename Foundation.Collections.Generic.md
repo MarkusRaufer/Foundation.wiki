@@ -55,7 +55,7 @@ Dictionary that allows duplicate keys.
 
 Dictionary that supports multiple values per key.
 
-### NonEmptyArrayValue
+### [NonEmptyArrayValue](Foundation.Collections.Generic.NonEmptyArrayValue)
 
 Immutable array that cannot be empty.
 
