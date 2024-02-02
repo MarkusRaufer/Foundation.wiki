@@ -31,7 +31,7 @@ Unordered collection considers the equality of all elements on `Equals`.
 
 This dictionary considers the equality of all keys and values `Equals`. The position of the elements are ignored.
 
-### EquatableHashSet
+### [EquatableHashSet](Foundation.Collections.Generic.EquatableHashSet)
 
 This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
 
