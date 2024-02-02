@@ -1,7 +1,7 @@
 
 # Welcome to the Foundation Library Wiki
 
-## Namespaces
+## Basic information about namespaces
 
 The namespaces correspond to the .NET namespace counterpart.
 
