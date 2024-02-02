@@ -431,41 +431,9 @@ Calls `action` for every item. If the list is empty `emptyAction` is called.
 }
 ```
 
-## HasNelements
+## HasAtLeast
 
-Calls `action` if items has `numberOfElements`.
-
-```csharp
-// example 1
-{
-   var numbers = new[] { 1, 2 };
-   var has3Elements = false;
-   void action()
-   {
-      has3Elements = true;
-   }
-
-   var result = numbers.HasNelements(3, action).ToArray();
-
-   // result contains: [ 1, 2 ]
-   // has3Elements == false
-}
-
-// example 2
-{
-   var numbers = new[] { 1, 2, 3 };
-   var has3Elements = false;
-   void action()
-   {
-      has3Elements = true;
-   }
-
-   var result = numbers.HasNelements(2, action).ToArray();
-
-   // result contains: [ 1, 2, 3 ]
-   // has3Elements == true
-}
-```
+Returns `items` if the list has at least `numberOfElements`.
 
 ## IfEmpty
 
