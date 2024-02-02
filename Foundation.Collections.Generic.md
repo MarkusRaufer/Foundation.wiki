@@ -7,7 +7,7 @@ This corresponds to the .NET namespace counterpart System.Collections.Generic.
 ## Value Collections
 Collections which the postfix `Value` like `ArrayValue` act like immutable values that can be compared. By using `Equals` each element of the collection is compared. `GetHashCode` considers all elements of the collection.
 
-### [[ArrayValue]]
+### [ArrayValue](Foundation.Collections.Generic.ArrayValue)
 
 Immutable array that compares each element on `Equals`.
 
