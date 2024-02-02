@@ -897,38 +897,6 @@ Assert.AreEqual(4, selected.Length);
 var expected = new object[] { "1", 3.3, "4", 6.6 };
 ```
 
-## OnEach
-
-Calls action on each element.
-
-## OnEmpty
-
-- Calls `action` if list is empty.
-- Calls `onEmpty` and returns a value if list is empty.
-
-```csharp
-// example 1
-{
-   var items = Enumerable.Empty<int>();
-
-   var isEmpty = false;
-   foreach (var _ in items.OnEmpty(() => isEmpty = true))
-   {
-   }
-
-   if(isEmpty)
-      ...
-}
-
-// example 2
-{
-   var items = Enumerable.Empty<int>();
-
-   var actual = items.OnEmpty(() => -1)
-                     .First(); // actual == [-1]
-}
-```
-
 ## Pairs
 
 Returns adjacent items as tuples.
