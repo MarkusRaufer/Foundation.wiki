@@ -47,10 +47,6 @@ Dictionary with immutable keys.
 
 Immutable list that compares each element on `Equals`.
 
-### MultiKeyMap
-
-Dictionary that allows duplicate keys.
-
 ### [MultiValueMap](Foundation.Collections.Generic.MultiValueMap)
 
 Dictionary that supports multiple values per key.
