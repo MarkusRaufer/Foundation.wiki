@@ -5,8 +5,6 @@ Extends `IEnumerable<T>` with **LINQ** like functionalities.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
-[TOC]
-
 Some examples:
 
 ## Aggregate
