@@ -81,7 +81,7 @@ A sorted set that can be filtered by a lambda expression.
 
 ## Extensions
 
-### EnumerableConditionals
+### [EnumerableConditionals](Foundation.Collections.Generic.EnumerableConditionals)
 
 Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
