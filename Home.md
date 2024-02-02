@@ -1,3 +1,4 @@
+<img src="https://github.com/MarkusRaufer/Foundation/assets/22823552/30acfc28-1d22-4554-b818-3542ca996a76" width="20%" align="right"/>
 
 # Welcome to the Foundation Library Wiki
 
