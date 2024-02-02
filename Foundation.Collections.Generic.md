@@ -79,18 +79,30 @@ A sorted list implementation that supports duplicates.
 
 A sorted set that can be filtered by a lambda expression.
 
-### UniqueValues
+## Extensions
 
-Immutable unordered collection that includes only unique values and considers the equality and number of all elements `Equals`.
+### EnumerableConditionals
 
-Extensions | Description                                                 
---- | ---
-[EnumerableConditionals](Foundation.Collections.Generic/EnumerableConditionals.md) | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
-[EnumerableEvents](Foundation.Collections.Generic/EnumerableEvents.md) | Extends `IEnumerable<T>` with ***LINQ*** like events.
-[EnumerableEx](Foundation.Collections.Generic/EnumerableEx.md) | Extends static Enumerable with ***LINQ*** like functionalities.
-[EnumerableExtensions](Foundation.Collections.Generic/EnumerableExtensions.md) | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
-[EnumerableTransformations](Foundation.Collections.Generic/EnumerableTransformations.md) | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
+Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
 
-Types | Description
---- | ---
-[Ordinal](Foundation.Collections.Generic/Ordinal.md) | Represents a value with an ordinal position of a list.
+### EnumerableEvents
+
+Extends `IEnumerable<T>` with ***LINQ*** like events.
+
+### EnumerableEx
+
+Extends static Enumerable with ***LINQ*** like functionalities.
+
+### EnumerableExtensions
+
+Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
+
+### EnumerableTransformations
+
+Extends `IEnumerable<T>` with ***LINQ*** like transformations.
+
+## Types
+
+### Ordinal
+
+Represents a value with an ordinal position of a list.
