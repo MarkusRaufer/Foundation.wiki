@@ -4,8 +4,6 @@ This corresponds to the .NET namespace counterpart System.
 
 Some examples:
 
-[TOC]
-
 ## BitConverterExt
 
 Extends the functionality of `System.BitConverter`.
