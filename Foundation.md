@@ -648,7 +648,7 @@ If option is some, the value is returned otherwise an exception is thrown.
 Converts an option of type T into an option of type TResult.
 
 - **TryGet**
-Returns a true if the option is Some otherwise false.
+If the option is Some, the `value` is set and it returns true otherwise it returns false.
 
 ```csharp
 
