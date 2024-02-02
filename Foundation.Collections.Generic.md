@@ -71,7 +71,7 @@ Immutable dictionary that cannot be empty.
 
 Same as `UniqueValues` but throws an exception if trying to create an empty. 
 
-### SortedList<T>
+### [SortedList<T>](Foundation.Collections.Generic.SortedList)
 
 A sorted list implementation that supports duplicates.
 
