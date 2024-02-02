@@ -63,7 +63,7 @@ Immutable array that cannot be empty.
 
 Immutable unordered collection that considers the equality of each element on `Equals`.
 
-### NonEmptyDictionaryValue
+### [NonEmptyDictionaryValue](Foundation.Collections.Generic.NonEmptyDictionaryValue)
 
 Immutable dictionary that cannot be empty.
 
