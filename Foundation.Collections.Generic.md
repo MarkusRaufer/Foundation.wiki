@@ -11,24 +11,77 @@ Collections which the postfix `Value` like `ArrayValue` act like immutable value
 
 Immutable array that compares each element on `Equals`.
 
-CollectionValue | unordered collection that compares each element on `Equals`.
-CountedHashSet | HashSet that counts all equal items added. If same item is added again the counter is incremented.
-[DictionaryValue](Foundation.Collections.Generic/dictionary-value.md) | Immutable dictionary that compares each element on `Equals`.
-EquatableCollection | unordered collection considers the equality of all elements on `Equals`.
-EquatableDictionary | This dictionary considers the equality of all keys and values `Equals`. The position of the elements are ignored.
-[EquatableHashSet](Foundation.Collections.Generic/EquatableHashSet.md) | This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
-EquatableList | This list considers the equality of all elements and their positions.
-FixedKeysDictionary | Dictionary with immutable keys.
-[ListValue](Foundation.Collections.Generic/ListValue.md) | Immutable list that compares each element on `Equals`.
-MultiKeyMap | Dictionary that allows duplicate keys.
-[MultiValueMap](Foundation.Collections.Generic/MultiValueMap.md) | Dictionary that supports multiple values per key.
-[NonEmptyArrayValue](Foundation.Collections.Genericc/NonEmptyArrayValue.md)  | Immutable array that cannot be empty.
-NonEmptyCollectionValue | Immutable unordered collection that considers the equality of each element on `Equals`.
-[NonEmptyDictionaryValue](Foundation.Collections.Generic/non-empty-dictionary-value.md) | Immutable dictionary that cannot be empty.
-[NonEmptySetValue](Foundation.Collections.Generic/NonEmptyUniqueValues.md) | Same as `UniqueValues` but throws an exception if trying to create an empty. 
-SortedList<T> | A sorted list implementation that supports duplicates.
-SortedSetX<T> | A sorted set that can be filtered by a lambda expression.
-UniqueValues | Immutable unordered collection that includes only unique values and considers the equality and number of all elements `Equals`.
+### CollectionValue
+
+Unordered collection that compares each element on `Equals`.
+
+### CountedHashSet
+
+HashSet that counts all equal items added. If same item is added again the counter is incremented.
+
+### DictionaryValue
+
+Immutable dictionary that compares each element on `Equals`.
+
+### EquatableCollection
+
+Unordered collection considers the equality of all elements on `Equals`.
+
+### EquatableDictionary
+
+This dictionary considers the equality of all keys and values `Equals`. The position of the elements are ignored.
+
+### EquatableHashSet
+
+This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
+
+### EquatableList
+
+This list considers the equality of all elements and their positions.
+
+### FixedKeysDictionary
+
+Dictionary with immutable keys.
+
+### ListValue
+
+Immutable list that compares each element on `Equals`.
+
+### MultiKeyMap
+
+Dictionary that allows duplicate keys.
+
+### MultiValueMap
+
+Dictionary that supports multiple values per key.
+
+### NonEmptyArrayValue
+
+Immutable array that cannot be empty.
+
+### NonEmptyCollectionValue
+
+Immutable unordered collection that considers the equality of each element on `Equals`.
+
+### NonEmptyDictionaryValue
+
+Immutable dictionary that cannot be empty.
+
+### NonEmptySetValue
+
+Same as `UniqueValues` but throws an exception if trying to create an empty. 
+
+### SortedList<T>
+
+A sorted list implementation that supports duplicates.
+
+### SortedSetX<T>
+
+A sorted set that can be filtered by a lambda expression.
+
+### UniqueValues
+
+Immutable unordered collection that includes only unique values and considers the equality and number of all elements `Equals`.
 
 Extensions | Description                                                 
 --- | ---
