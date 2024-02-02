@@ -99,6 +99,6 @@ Extends `IEnumerable<T>` with ***LINQ*** like transformations.
 
 ## Types
 
-### Ordinal
+### [Ordinal](Foundation.Collections.Generic.Ordinal)
 
 Represents a value with an ordinal position of a list.
