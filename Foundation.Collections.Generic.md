@@ -7,9 +7,10 @@ This corresponds to the .NET namespace counterpart System.Collections.Generic.
 ## Value Collections
 Collections which the postfix `Value` like `ArrayValue` act like immutable values that can be compared. By using `Equals` each element of the collection is compared. `GetHashCode` considers all elements of the collection.
 
-Value Collections | Description                                                 
---- | ---
-[ArrayValue](Foundation.Collections.Generic/ArrayValue.md) | Immutable array that compares each element on `Equals`.
+### ArrayValue
+
+Immutable array that compares each element on `Equals`.
+
 CollectionValue | unordered collection that compares each element on `Equals`.
 CountedHashSet | HashSet that counts all equal items added. If same item is added again the counter is incremented.
 [DictionaryValue](Foundation.Collections.Generic/dictionary-value.md) | Immutable dictionary that compares each element on `Equals`.
