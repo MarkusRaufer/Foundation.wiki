@@ -5,6 +5,7 @@
 This corresponds to the .NET namespace counterpart System.Collections.Generic.
 
 ## Value Collections
+
 Collections which the postfix `Value` like `ArrayValue` act like immutable values that can be compared. By using `Equals` each element of the collection is compared. `GetHashCode` considers all elements of the collection.
 
 ### [ArrayValue](Collections.Generic.ArrayValue)
@@ -19,7 +20,7 @@ Unordered collection that compares each element on `Equals`.
 
 HashSet that counts all equal items added. If same item is added again the counter is incremented.
 
-### [DictionaryValue](Foundation.Collections.Generic.DictionaryValue)
+### [DictionaryValue](Collections.Generic.DictionaryValue)
 
 Immutable dictionary that compares each element on `Equals`.
 
@@ -31,7 +32,7 @@ Unordered collection considers the equality of all elements on `Equals`.
 
 This dictionary considers the equality of all keys and values `Equals`. The position of the elements are ignored.
 
-### [EquatableHashSet](Foundation.Collections.Generic.EquatableHashSet)
+### [EquatableHashSet](Collections.Generic.EquatableHashSet)
 
 This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
 
@@ -43,15 +44,15 @@ This list considers the equality of all elements and their positions.
 
 Dictionary with immutable keys.
 
-### [ListValue](Foundation.Collections.Generic.ListValue)
+### [ListValue](Collections.Generic.ListValue)
 
 Immutable list that compares each element on `Equals`.
 
-### [MultiValueMap](Foundation.Collections.Generic.MultiValueMap)
+### [MultiValueMap](Collections.Generic.MultiValueMap)
 
 Dictionary that supports multiple values per key.
 
-### [NonEmptyArrayValue](Foundation.Collections.Generic.NonEmptyArrayValue)
+### [NonEmptyArrayValue](Collections.Generic.NonEmptyArrayValue)
 
 Immutable array that cannot be empty.
 
@@ -59,7 +60,7 @@ Immutable array that cannot be empty.
 
 Immutable unordered collection that considers the equality of each element on `Equals`.
 
-### [NonEmptyDictionaryValue](Foundation.Collections.Generic.NonEmptyDictionaryValue)
+### [NonEmptyDictionaryValue](Collections.Generic.NonEmptyDictionaryValue)
 
 Immutable dictionary that cannot be empty.
 
@@ -67,7 +68,7 @@ Immutable dictionary that cannot be empty.
 
 Same as `UniqueValues` but throws an exception if trying to create an empty. 
 
-### [SortedList<T>](Foundation.Collections.Generic.SortedList)
+### [SortedList<T>](Collections.Generic.SortedList)
 
 A sorted list implementation that supports duplicates.
 
@@ -77,7 +78,7 @@ A sorted set that can be filtered by a lambda expression.
 
 ## Extensions
 
-### [EnumerableConditionals](Foundation.Collections.Generic.EnumerableConditionals)
+### [EnumerableConditionals](Collections.Generic.EnumerableConditionals)
 
 Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
@@ -85,20 +86,20 @@ Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
 Extends `IEnumerable<T>` with ***LINQ*** like events.
 
-### [EnumerableEx](Foundation.Collections.Generic.EnumerableEx)
+### [EnumerableEx](Collections.Generic.EnumerableEx)
 
 Extends static Enumerable with ***LINQ*** like functionalities.
 
-### [EnumerableExtensions](Foundation.Collections.Generic.EnumerableExtensions)
+### [EnumerableExtensions](Collections.Generic.EnumerableExtensions)
 
 Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
 
-### [EnumerableTransformations](Foundation.Collections.Generic.EnumerableTransformations)
+### [EnumerableTransformations](Collections.Generic.EnumerableTransformations)
 
 Extends `IEnumerable<T>` with ***LINQ*** like transformations.
 
 ## Types
 
-### [Ordinal](Foundation.Collections.Generic.Ordinal)
+### [Ordinal](Collections.Generic.Ordinal)
 
 Represents a value with an ordinal position of a list.
