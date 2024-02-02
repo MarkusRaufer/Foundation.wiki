@@ -97,7 +97,7 @@ Extends static Enumerable with ***LINQ*** like functionalities.
 
 Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
 
-### EnumerableTransformations
+### [EnumerableTransformations](Foundation.Collections.Generic.EnumerableTransformations)
 
 Extends `IEnumerable<T>` with ***LINQ*** like transformations.
 
