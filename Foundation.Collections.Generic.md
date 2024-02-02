@@ -43,7 +43,7 @@ This list considers the equality of all elements and their positions.
 
 Dictionary with immutable keys.
 
-### ListValue
+### [ListValue](Foundation.Collections.Generic.ListValue)
 
 Immutable list that compares each element on `Equals`.
 
