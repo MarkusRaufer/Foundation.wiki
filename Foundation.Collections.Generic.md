@@ -19,7 +19,7 @@ Unordered collection that compares each element on `Equals`.
 
 HashSet that counts all equal items added. If same item is added again the counter is incremented.
 
-### DictionaryValue
+### [DictionaryValue](Foundation.Collections.Generic.DictionaryValue)
 
 Immutable dictionary that compares each element on `Equals`.
 
