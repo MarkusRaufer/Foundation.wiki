@@ -1080,10 +1080,9 @@ This is equivalent to the Scala `scanLeft` function.
    var scanned = numbers.ScanLeft(0, (x, y) => x + y)
                      .ToArray();
 
-   // scanned == [0, 1, 3, 6, 10, 15]
+   // scanned == [1, 3, 6, 10, 15]
 
    // method iterations
-   // 0                 =  0 (seed)
    // 0 + 1             =  1
    // 1 + 2             =  3
    // 1 + 2 + 3         =  6
