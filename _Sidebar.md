@@ -1,6 +1,6 @@
 # [[Home]]
 
-# [Foundation](#Foundation)
+# [Foundation](Foundation)
 
 # [[Foundation.Buffers]]
 
