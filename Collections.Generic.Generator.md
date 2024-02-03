@@ -1,13 +1,13 @@
-# EnumerableEx
+# Generator
 
-Extends static `Enumerable` with **LINQ** like functionalities.
+A generator with **LINQ** like functionalities.
 
 **Definition**
 Namespace: Foundation.Collections.Generic
 
 Some examples:
 
-## Generator
+## Create
   
 Creates an endless number of elements.
 
