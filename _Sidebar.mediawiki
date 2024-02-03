@@ -1,3 +1,3 @@
 
 # [[Foundation]]
-- __TOC__
+- Foundation.__TOC__
