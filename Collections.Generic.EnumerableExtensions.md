@@ -1078,7 +1078,7 @@ This is equivalent to the Scala `scanLeft` function.
 {
    var numbers = Enumerable.Range(1, 5);
    var scanned = numbers.ScanLeft(0, (x, y) => x + y)
-                     .ToArray();
+                        .ToArray();
 
    // scanned == [1, 3, 6, 10, 15]
 
