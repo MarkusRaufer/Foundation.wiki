@@ -343,7 +343,7 @@ var hashCode = HashCode.CreateBuilder()
 
 ## Id
   
-An entity identifier.
+Id is a generic identifier. You can easily change the containing type without changing the source code.
 
 ```csharp
 
