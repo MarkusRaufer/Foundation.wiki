@@ -82,7 +82,7 @@ A sorted set that can be filtered by a lambda expression.
 
 Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
-### [EnumerableEvents](Foundation.Collections.Generic.EnumerableEvents)
+### [EnumerableEvents](Collections.Generic.EnumerableEvents)
 
 Extends `IEnumerable<T>` with ***LINQ*** like events.
 
