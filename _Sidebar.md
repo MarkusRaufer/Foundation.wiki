@@ -4,4 +4,4 @@
 
 # [[Foundation.Buffers]]
 
-#[[Foundation.Collections]]
+# [[Foundation.Collections.Generic]]
