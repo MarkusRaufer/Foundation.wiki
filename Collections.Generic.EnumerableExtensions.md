@@ -1103,7 +1103,7 @@ This is equivalent to the Scala `scanRight` function.
    var scanned = values.ScanRight("z", (x, y) => x + y)
                        .ToArray();
 
-   // scanned == [ "Cz", "BCz", "ABCz" ]
+   // scanned == [ "ABCz", "BCz", "Cz", "z" ]
 
    // method iterations
    // A + B + C + z = ABCz
