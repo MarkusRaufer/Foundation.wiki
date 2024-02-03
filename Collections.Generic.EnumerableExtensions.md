@@ -1090,6 +1090,44 @@ This is equivalent to the Scala `scanLeft` function.
    // 1 + 2 + 3 + 4 + 5 = 15
 }
 ```
+
+## ScanRight
+
+Enables you to do folds like Aggregate, while collecting the intermediate results.
+This is equivalent to the Scala `scanRight` function.
+
+```csharp
+// example 1
+{
+   var values = new[] { "A", "B", "C" };
+   var scanned = values.ScanRight("z", (x, y) => x + y)
+                       .ToArray();
+
+   // scanned == [ "Cz", "BCz", "ABCz" ]
+
+   // method iterations
+   // A + B + C + z = ABCz
+   // B + C + z     = BCz
+   // C + z         = Cz
+   // z             = z
+}
+
+// example 2
+{
+   var numbers = Enumerable.Range(1, 5);
+   var scanned = numbers.ScanRight(0, (x, y) => x + y)
+                        .ToArray();
+
+   //method iterations
+   //5 + 4 + 3 + 2 + 1 = 15
+   //5 + 4 + 3 + 2     = 14
+   //5 + 4 + 3         = 12
+   //5 + 4             =  9
+   //5 + 0             =  5
+   //0                 =  0
+}
+```
+
 ## SelectError, SelectOk
 
 - Returns a list of `TError` values from a list of `Result<TOk, TError>`.
