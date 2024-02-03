@@ -1054,7 +1054,26 @@ var result = numbers.RemoveTail().ToArray();
    // modified == [1, 0, 3, 0, 5, 6, 7, 8, 9, 10]
 }
 ```
+## ScanLeft
 
+Enables you to do folds like Aggregate, while collecting the intermediate results.
+This is equivalent to the Scala `scanLeft` function.
+
+```csharp
+var numbers = Enumerable.Range(1, 5);
+var scanned = numbers.ScanLeft(0, (x, y) => x + y)
+                     .ToArray();
+
+// scanned == [0, 1, 3, 6, 10, 15]
+
+// method iterations
+// 0                 =  0 (seed)
+// 0 + 1             =  1
+// 1 + 2             =  3
+// 1 + 2 + 3         =  6
+// 1 + 2 + 3 + 4     = 10
+// 1 + 2 + 3 + 4 + 5 = 15
+```
 ## SelectError, SelectOk
 
 - Returns a list of `TError` values from a list of `Result<TOk, TError>`.
