@@ -86,10 +86,6 @@ Extends `IEnumerable<T>` with ***LINQ*** like conditional functions.
 
 Extends `IEnumerable<T>` with ***LINQ*** like events.
 
-### [EnumerableEx](Collections.Generic.EnumerableEx)
-
-Extends static Enumerable with ***LINQ*** like functionalities.
-
 ### [EnumerableExtensions](Collections.Generic.EnumerableExtensions)
 
 Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
@@ -97,6 +93,10 @@ Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
 ### [EnumerableTransformations](Collections.Generic.EnumerableTransformations)
 
 Extends `IEnumerable<T>` with ***LINQ*** like transformations.
+
+### [Generator](Collections.Generic.Generator)
+
+A generator with ***LINQ*** like functionalities.
 
 ## Types
 
