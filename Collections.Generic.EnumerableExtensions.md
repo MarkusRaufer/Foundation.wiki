@@ -46,7 +46,7 @@ var eq = numbers.AllEqual(); // eq == true
 
 ## AverageMedian
 
-Returns the median of all values returned by the converter.
+Returns the median of a list of values.
 
 ```csharp
 //odd number of elements
