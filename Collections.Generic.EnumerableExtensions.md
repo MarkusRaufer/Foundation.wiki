@@ -672,8 +672,8 @@ Returns matching items of both lists with their occurrencies.
    // matching contains:
    [
       // lhs     rhs
-      ((1, 3), (2, 3)),
-      ((1, 1), (1, 1)),
+      ((1, 3), (2, 3)), // the correlating 3 occurs left 1 times and right 2 times.
+      ((1, 1), (1, 1)), // the correlating 1 occurs left 1 times and right 1 times.
    ]
 }
 ```
