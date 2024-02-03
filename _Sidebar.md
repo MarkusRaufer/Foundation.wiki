@@ -1,6 +1,7 @@
 # [[Home]]
 
-# [Foundation](Foundation/*)
+# [[Foundation]]
+- [Foundation](__TOC__)
 
 # [[Foundation.Buffers]]
 
