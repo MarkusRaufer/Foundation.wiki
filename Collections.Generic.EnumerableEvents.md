@@ -38,9 +38,9 @@ foreach (var n in numbers.AfterFirst(() => hasMoreThanOne = true)))
 }
 ```
 
-## OnEach
+## OnFirst
 
-Calls action on each element.
+Calls action on first element.
 
 ```csharp
 
