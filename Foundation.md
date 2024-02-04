@@ -737,7 +737,7 @@ var diff = period1.SymmetricDifference(period2);
 var merged = period1.Union(period2); // only merge when overlapping.
 ```
 
-## Quantity
+## Quantity<TUnit, TValue>
 This value object specifies a quantity with ***Unit*** and ***Value***.
 
 - **IsEmpty**
