@@ -509,7 +509,7 @@ This is a named identifier. The name and value are used for equality and compari
 
 ## Number
 
-Inherits from [[Foundation#OneOf]] and represents any number type.
+Inherits from [OneOf](Foundation#OneOf) and represents any number type.
 
 ```csharp
 // example
