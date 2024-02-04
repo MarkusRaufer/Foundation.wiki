@@ -825,6 +825,7 @@ var rnd = new Random();
   var value = rnd.NextDouble(min: 3.5D, 7.2D);
 }
 ```
+
 - **NextGuid**
 
 ```csharp
@@ -834,6 +835,25 @@ var rnd = new Random();
   // this can be used for tests.
   var guid = rnd.NextGuid();
 }
+```
+
+- **Number**
+
+Inherits from [[OneOf]] and represents any number type.
+
+```csharp
+// example
+
+myMethod(3);
+myMethod(1.23);
+myMethod(5M);
+myMethod('7');
+
+void myMethod(Number number)
+{
+   ...
+}
+
 ```
 
 ## RandomHelper
