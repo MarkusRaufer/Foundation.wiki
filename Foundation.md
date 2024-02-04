@@ -506,6 +506,26 @@ This is a named identifier. The name and value are used for equality and compari
 }
 ```
 
+
+## Number
+
+Inherits from [[Foundation#OneOf]] and represents any number type.
+
+```csharp
+// example
+
+myMethod(3);
+myMethod(1.23);
+myMethod(5M);
+myMethod('7');
+
+void myMethod(Number number)
+{
+   ...
+}
+
+```
+
 ## OneOf
 
 This class represents disjoint alternatives of types. Types are mutually exclusive. Just one of the types is set.
@@ -835,25 +855,6 @@ var rnd = new Random();
   // this can be used for tests.
   var guid = rnd.NextGuid();
 }
-```
-
-- **Number**
-
-Inherits from [[OneOf]] and represents any number type.
-
-```csharp
-// example
-
-myMethod(3);
-myMethod(1.23);
-myMethod(5M);
-myMethod('7');
-
-void myMethod(Number number)
-{
-   ...
-}
-
 ```
 
 ## RandomHelper
