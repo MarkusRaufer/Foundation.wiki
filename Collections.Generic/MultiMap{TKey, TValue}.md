@@ -1,4 +1,4 @@
-# MultiMap<TKey, TValue>
+# MultiMap{TKey, TValue}
 
 Dictionary that supports multiple values per key.
 

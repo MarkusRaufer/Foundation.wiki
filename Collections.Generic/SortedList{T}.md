@@ -1,4 +1,4 @@
-# SortedList<T>
+# SortedList{T}
 
 Represents a `ICollection<T>` and a `IReadOnlyList<T>` that is sorted by its values. 
 

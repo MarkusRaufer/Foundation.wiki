@@ -1,4 +1,4 @@
-# EquatableHashSet
+# EquatableHashSet{T}
 
 Immutable unordered HashSet that considers the equality of all elements.  
 `GetHashCode` considers all values.

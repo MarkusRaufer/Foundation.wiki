@@ -1,4 +1,4 @@
-# ListValue
+# ListValue{T}
 
 This list acts like `List` but compares each element on `Equals`. That enables the comparison of two lists.
 `GetHashCode` considers all elements of the list.
