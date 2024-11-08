@@ -1056,7 +1056,7 @@ Returns ***error*** or throws an exception is `IsOk` is true.
 Returns ***ok*** or throws an exception is `IsOk` is false.
 
 - **ToOption**
-Creates on [[#optiont]] from the `Result`. If `IsOk` is true `Option.Some(TOk)` is created otherwise `Option.None<TError>`.
+Creates on [Option{T}](Foundation#optiont) from the `Result`. If `IsOk` is true `Option.Some(TOk)` is created otherwise `Option.None<TError>`.
 
 - **TryGetError**
 If true an ***error*** value exists otherwise it is false and ***error*** is not set.
@@ -1125,8 +1125,8 @@ Should be thrown when return value is not within the expected range.
 This class can be used to avoid state. With this class you can have e.g. an if statement that always returns value.
 
 - **ReturnsOption**
-  - Returns an [[#optiont]].
-  - Returns an [[#optiont]]. If `decision` is true it returns `Some`  otherwise `None`.
+  - Returns an [Option{T}](Foundation#optiont).
+  - Returns an [Option{T}](Foundation#optiont). If `decision` is true it returns `Some`  otherwise `None`.
 
 - **Returns**
 Returns allways a value.
