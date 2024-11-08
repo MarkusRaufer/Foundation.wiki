@@ -31,7 +31,7 @@ HashSetValue{T} | Immutable unordered collection that includes only unique value
 [[NonEmptyArrayValue{T}]] | Immutable array that cannot be empty.
 NonEmptyCollectionValue{T} | Immutable unordered collection that considers the equality of each element on `Equals`.
 [[NonEmptySetValue{T}]] | Same as `HashSetValue` but throws an exception if trying to create an empty one. 
-SortedList{T} | A sorted list implementation that supports duplicates.
+[[SortedList{T}]] | A sorted list implementation that supports duplicates.
 SortedSetX{T} | A sorted set that can be filtered by a lambda expression.
 
 ### Dictionaries
@@ -51,9 +51,9 @@ Extensions | Description
 --- | ---
 [[EnumerableConditionals]] | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
 [[EnumerableEvents]] | Extends `IEnumerable<T>` with ***LINQ*** like events.
-[[RangeExtensions]] | Extends `System.Range`.
 [[EnumerableExtensions]] | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
 [[EnumerableTransformations]] | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
+[[RangeExtensions]] | Extends `System.Range`.
 
 ## Types
 Types | Description
