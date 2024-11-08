@@ -4,8 +4,6 @@
 
 This contains types which correspond to the .NET namespace `System`.
 
-Some examples:
-
 - [Foundation](#foundation)
   - [BitConverterExt](#bitconverterext)
   - [ByteString](#bytestring)
