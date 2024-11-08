@@ -1,10 +1,12 @@
-<img src="https://github.com/MarkusRaufer/Foundation/assets/22823552/30acfc28-1d22-4554-b818-3542ca996a76" width="20%" align="right"/>
+<img style="width: 25%; float: right" src="foundation_logo_colored.png"/>
 
 # Foundation
 
 This corresponds to the .NET namespace counterpart System.
 
 Some examples:
+
+[TOC]
 
 ## BitConverterExt
 
@@ -333,7 +335,7 @@ var hashCode = HashCode.FromHashCode(hashcode1, hashcode2, ...);
 var hashCode = HashCode.FromObject(obj1, obj2, ...);
 
 // example 3
-var hashCode = HashCode.CreateBuilder()
+var hashCode = HashCode.CreateBuilder();
                        .AddObject(obj1, obj2, ...)
                        .AddHashCode(hc1, hc2, ...)
                        .AddObjects(objects)         // list of objects
@@ -343,7 +345,7 @@ var hashCode = HashCode.CreateBuilder()
 
 ## Id
   
-Id is a generic identifier. You can easily change the type of the contained value without changing the source code.
+An entity identifier.
 
 ```csharp
 
@@ -351,7 +353,7 @@ Id is a generic identifier. You can easily change the type of the contained valu
 {
   var transactionId = Id.New(Guid.NewGuid());
 
-  var invoiceNumber = Id.New("294-5220381-3931160");
+  var invoiceNumber = Id.New<Invoice>("294-5220381-3931160");
 }
 
 // example Id considering the EntityType
@@ -459,6 +461,18 @@ Check the type of an object.
 }
 
 ```
+
+## Money
+
+This value object represents a **RegionInfo** with an **Amount**. For the `name` argument of the `New(string name, decimal amount)` method see `RegionInfo` constructor.
+
+```
+var dollar = Money.New("en-US", 10.50M);
+var euro   = Money.New("de-de", 10.50M);
+
+var eq = dollar.Equals(euro); // eq is false
+```
+
 ## NamedId
 
 This is a named identifier. The name and value are used for equality and comparison.
@@ -504,26 +518,6 @@ This is a named identifier. The name and value are used for equality and compari
 
   var eq = id1.Equals(id3); // eq is false
 }
-```
-
-
-## Number
-
-Inherits from [OneOf](Foundation#OneOf) and represents any number type.
-
-```csharp
-// example
-
-myMethod(3);
-myMethod(1.23);
-myMethod(5M);
-myMethod('7');
-
-void myMethod(Number number)
-{
-   ...
-}
-
 ```
 
 ## OneOf
@@ -642,16 +636,19 @@ var hasState = oneOf.TryGet(out string? fruit) // oneOf == "orange"
 ```
 ## Option
   
-Option represents an optional value that can be Some or None. This should be used to get rid of null and can be used with reference types and value types.
+Option can be Some or None. This should be used to get rid of null and can be used with reference types and value types.
 
 - **==**
 Can be used to compare two options ot an option and a value.
 
+- **Either**
+Calls function `some`, if ***IsSome*** is true. Calls function `none`, if ***IsSome*** is false.
+
 - **Invoke**
 Calls action `some` if ***IsSome*** is true. Calls action `none` if ***IsSome*** is false.
 
-- **Either**
-Calls function `some`, if ***IsSome*** is true. Calls function `none`, if ***IsSome*** is false.
+- **IsSomeAndAlso**
+Returns true if ***IsSome*** is true and `predictate` returns true.
 
 - **OnNone**
 Calls ***Action*** `action` if `option` is none.
@@ -668,7 +665,7 @@ If option is some, the value is returned otherwise an exception is thrown.
 Converts an option of type T into an option of type TResult.
 
 - **TryGet**
-Returns true if the option is Some otherwise it returns false. The `value` is set only when true.
+If returning true it has a value otherwise it returns false. This is the fastest way to get the value without having a side effect.
 
 ```csharp
 
@@ -712,6 +709,10 @@ var value = maybe.OrThrow(); // returns value if IsSome is true otherwise throws
 
 var optionalNumber = Option.Some(12);
 var newOption = optionalNumber.To(x => x.ToString()); // Option.Some("12");
+
+var option = Option.Some(5);
+if (option.TryGet(out var number))
+    ...
 ```
 
 ## Period
@@ -757,7 +758,7 @@ var diff = period1.SymmetricDifference(period2);
 var merged = period1.Union(period2); // only merge when overlapping.
 ```
 
-## Quantity<TUnit, TValue>
+## Quantity
 This value object specifies a quantity with ***Unit*** and ***Value***.
 
 - **IsEmpty**
@@ -811,50 +812,57 @@ var number = rnd.GetItem(numbers); //number is randomly selected from numbers
 
 ```csharp
 
-// examples
+// example
 
 var rnd = new Random();
-
-// example 1
-{
-  var numbers = rnd.IntegersWithoutDuplicates(min: 1, max: 100);
-}
+var numbers = rnd.IntegersWithoutDuplicates(min: 1, max: 100);
 ```
 
 - **NextBoolean**
 
 ```csharp
-// example 2
-{
-  var boolean = rnd.NextBoolean();
-}
+// example
+
+var boolean = rnd.NextBoolean();
+```
+- **NextDateOnly**
+```csharp
+// example
+ var min = new DateOnly(2020, 6, 15);
+ var max = new DateOnly(2020, 7, 15);
+
+ var dateOnly = random.NextDateOnly(min, max);
 ```
 - **NextDateTime** 
 
 ```csharp
-// example 3
-{
-  var dt = rnd.NextDateTime(new (2022, 6, 3), new (2022, 6, 5))
-}
+// example
+
+var dt = rnd.NextDateTime(new (2022, 6, 3), new (2022, 6, 5))
 ```
 - **NextDouble**
 
 ```csharp
-// example 4
-{
-  var value = rnd.NextDouble(min: 3.5D, 7.2D);
-}
-```
+// example
 
+var value = rnd.NextDouble(min: 3.5D, 7.2D);
+```
 - **NextGuid**
 
 ```csharp
-// example 5
-{
-  // with the same seed for Random you get the same sequence.
-  // this can be used for tests.
-  var guid = rnd.NextGuid();
-}
+// example
+
+// with the same seed for Random you get the same sequence.
+// this can be used for tests.
+var guid = rnd.NextGuid();
+```
+- **NextTimeOnly**
+```csharp
+// example
+var min = new TimeOnly(8, 0, 0);
+var max = new TimeOnly(17, 0, 0);
+
+var timeOnly = random.NextTimeOnly(min, max);
 ```
 
 ## RandomHelper

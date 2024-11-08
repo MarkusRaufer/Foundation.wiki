@@ -1,8 +1,10 @@
-<img src="https://github.com/MarkusRaufer/Foundation/assets/22823552/30acfc28-1d22-4554-b818-3542ca996a76" width="20%" align="right"/>
+<img style="width: 25%; float: right" src="foundation_logo_colored.png"/>
 
 # Foundation.Buffers
 
 Everything about performant buffer access using Spans.
+
+[TOC]
 
 ## CharSplitEnumerator
 
