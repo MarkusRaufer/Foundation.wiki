@@ -1,8 +1,8 @@
-<img style="width: 25%; float: right" src="foundation_logo_colored.png"/>
+<img src="foundation_logo_colored.png" alt="Logo" width="150" align="right"/>
 
 # Foundation
 
-This corresponds to the .NET namespace counterpart System.
+This contains types which correspond to the .NET namespace `System`.
 
 Some examples:
 

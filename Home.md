@@ -1,4 +1,6 @@
-<img style="width:100px; float: right" src="foundation_logo_colored.png" alt="Logo"/>
+<!-- <img style="width:100px; float: right" src="foundation_logo_colored.png" alt="Logo"/> -->
+
+<img src="foundation_logo_colored.png" alt="Logo" width="150" align="right"/>
 
 # Foundation
 
