@@ -33,4 +33,4 @@ The namespaces correspond to the .NET counterparts.
 
 - [[Foundation]]
 - [[Foundation.Buffers]]
-- [[Foundation.Collections.Generic]]
+- [[Foundation.Collections.Generic-root]]
