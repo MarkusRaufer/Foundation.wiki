@@ -49,7 +49,7 @@ HashMapValue{TKey, TValue} | This is an immutable `HashMap`. Using `Equals` cons
 ## Extensions
 Extensions | Description                                                 
 --- | ---
-[EnumerableConditionals](Foundation.Collections.Generic/EnumerableConditionals.md) | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
+[[EnumerableConditionals]] | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
 [EnumerableEvents](Foundation.Collections.Generic/EnumerableEvents.md) | Extends `IEnumerable<T>` with ***LINQ*** like events.
 [RangeExtensions](Foundation.Collections.Generic/EnumerableEx.md) | Extends `System.Range`.
 [EnumerableExtensions](Foundation.Collections.Generic/EnumerableExtensions.md) | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.

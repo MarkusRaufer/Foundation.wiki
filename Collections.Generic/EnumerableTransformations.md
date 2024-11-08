@@ -5,7 +5,16 @@ Extends `IEnumerable<T>` with **LINQ** like transformations.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
-[TOC]
+- [EnumerableTransformations](#enumerabletransformations)
+  - [SplitIntoStreams](#splitintostreams)
+  - [ToBreakable](#tobreakable)
+  - [ToDualOrdinalStreams](#todualordinalstreams)
+  - [ToMultiValueMap](#tomultivaluemap)
+  - [ToOneToMany](#toonetomany)
+  - [ToOneToOne](#toonetoone)
+  - [ToOptions](#tooptions)
+  - [ToOrdinals](#toordinals)
+  - [ToReadOnlyCollection](#toreadonlycollection)
 
 Some examples:
 

@@ -5,7 +5,14 @@ Extends `IEnumerable<T>` with **LINQ** like events.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
-[TOC]
+- [EnumerableEvents](#enumerableevents)
+  - [AfterEach](#aftereach)
+  - [AfterFirst](#afterfirst)
+  - [OnEach](#oneach)
+  - [OnEmpty](#onempty)
+  - [OnFirst, OnLast](#onfirst-onlast)
+  - [OnNth](#onnth)
+  - [OnNths](#onnths)
 
 Some examples:
 

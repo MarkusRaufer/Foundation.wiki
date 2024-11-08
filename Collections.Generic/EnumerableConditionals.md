@@ -5,7 +5,20 @@ Extends `IEnumerable<T>` with **LINQ** like conditionals functions.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
-[TOC]
+- [EnumerableConditionals](#enumerableconditionals)
+  - [AddIfEmpty](#addifempty)
+  - [EmptyIfNull](#emptyifnull)
+  - [IfEmpty](#ifempty)
+  - [IsInAscendingOrder](#isinascendingorder)
+  - [IsSubsetOf](#issubsetof)
+  - [IsNullOrEmpty](#isnullorempty)
+  - [ModifyIf](#modifyif)
+  - [NotNull](#notnull)
+  - [NotOfType](#notoftype)
+  - [OnlyWhen](#onlywhen)
+  - [ThrowIfElementNull](#throwifelementnull)
+  - [ThrowIfEmpty](#throwifempty)
+  - [ThrowIfNull](#throwifnull)
 
 Some examples:
 
