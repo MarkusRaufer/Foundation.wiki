@@ -9,10 +9,10 @@ Namespace: Foundation.Collections.Generic
   - [SplitIntoStreams](#splitintostreams)
   - [ToBreakable](#tobreakable)
   - [ToDualOrdinalStreams](#todualordinalstreams)
-  - [ToMultiValueMap](#tomultivaluemap)
+  - [ToMultiMap](#tomultimap)
   - [ToOneToMany](#toonetomany)
   - [ToOneToOne](#toonetoone)
-  - [ToOptions](#tooptions)
+  - [ToOptions{T, TResult}](#tooptionst-tresult)
   - [ToOrdinals](#toordinals)
   - [ToReadOnlyCollection](#toreadonlycollection)
 
@@ -135,9 +135,9 @@ var all = numbers.ToDualOrdinalStreams(n => 0 == n % 15, _ => "FizzBuzz", isExha
 ]
 ```
 
-## ToMultiValueMap
+## ToMultiMap
 
-Creates a [MultiValueMap](MultiValueMap.md) from an enumerable.
+Creates a [[MultiMap{TKey, TValue}]] from an enumerable.
 
 ## ToOneToMany
 
@@ -147,13 +147,13 @@ Creates from a list with duplicate keys (**n : m** => relationship) a list with 
 
 Normalizes a one to many collection (**n : m** => relationship) to one to one (**1 : n** => relationship).
 
-## ToOptions
+## ToOptions{T, TResult}
 
-Transforms items from T to [Options<TResult>](../Foundation.md#option). If T could not transformed to TResult a Option.None is returned.
+Transforms items from T to `Option<TResult>`. If T could not transformed to TResult a `Option.None` is returned. See also [[Option{T}]].
 
 ## ToOrdinals
 
-Transforms items to a list of [Ordinals](Ordinal.md). Which are tuples containing the ordinal position an value.
+Transforms items to a list of [[Ordinal]]. Which are tuples containing the ordinal position an value.
 
 ## ToReadOnlyCollection
 

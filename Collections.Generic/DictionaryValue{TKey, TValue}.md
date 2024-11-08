@@ -1,4 +1,4 @@
-# DictionaryValue<TKey, TValue>
+# DictionaryValue{TKey, TValue}
 
 This is an immutable dictionary that enables the comparison of two dictionaries.Using `Equals` compares each element of both dictionaries. `DictionaryValue` acts like a value object.
 

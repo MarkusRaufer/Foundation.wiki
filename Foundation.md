@@ -28,7 +28,7 @@ This contains types which correspond to the .NET namespace `System`.
   - [Money](#money)
   - [NamedId](#namedid)
   - [OneOf](#oneof)
-  - [Option](#option)
+  - [Option{T}](#optiont)
   - [Period](#period)
   - [Quantity](#quantity)
   - [RandomExtensions](#randomextensions)
@@ -673,7 +673,7 @@ var oneOf = new OneOf<int, string>("orange");
 var hasState = oneOf.TryGet(out string? fruit) // oneOf == "orange"
                                                // hasState == true
 ```
-## Option
+## Option{T}
   
 Option can be Some or None. This should be used to get rid of null and can be used with reference types and value types.
 
