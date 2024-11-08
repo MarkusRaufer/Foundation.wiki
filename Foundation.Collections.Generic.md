@@ -51,6 +51,7 @@ Extensions | Description
 [EnumerableExtensions](Foundation.Collections.Generic/EnumerableExtensions.md) | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
 [EnumerableTransformations](Foundation.Collections.Generic/EnumerableTransformations.md) | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
 
+## Types
 Types | Description
 ----- | -----------
 [Ordinal](Foundation.Collections.Generic/Ordinal.md) | Represents a value with an ordinal position of a list.
