@@ -2,12 +2,21 @@
 
 # Foundation.Collections.Generic
 
-
 TThis contains types which correspond to the .NET namespace `System.Collections.Generic`.
+
+- [Foundation.Collections.Generic](#foundationcollectionsgeneric)
+  - [Collections](#collections)
+    - [Lists](#lists)
+    - [Dictionaries](#dictionaries)
+  - [Extensions](#extensions)
+  - [Types](#types)
+
 
 ## Collections
 
 Collections with the postfix `Value` act like a value object in `DDD` (domain-driven design). E.g.`ArrayValue` is an immutable array that can be compared with another `ArrayValue`. By using `Equals` each element of the collection is compared as well as the position of each element. `GetHashCode` considers all elements of the collection. This is important when you are using records with collection properties. Using standard .NET collections as property of a record makes that record invalid.
+
+### Lists
 
 Lists | Description                                                 
 ----------- | -----------
@@ -25,6 +34,8 @@ NonEmptyCollectionValue{T} | Immutable unordered collection that considers the e
 SortedList{T} | A sorted list implementation that supports duplicates.
 SortedSetX{T} | A sorted set that can be filtered by a lambda expression.
 
+### Dictionaries
+
 Dictionaries | Description                                                 
 ----------- | -----------
 [DictionaryValue{TKey, TValue}](Foundation.Collections.Generic/dictionary-value.md) | Immutable dictionary that compares each element on `Equals`.
@@ -35,14 +46,7 @@ HashMapValue{TKey, TValue} | This is an immutable `HashMap`. Using `Equals` cons
 [MultiMap{TKey, TValue}](Foundation.Collections.Generic/MultiValueMap.md) | Dictionary that supports multiple values per key.
 [NonEmptyDictionaryValue{TKey, TValue}](Foundation.Collections.Generic/non-empty-dictionary-value.md) | Immutable dictionary that cannot be empty.
 
-Extensions | Description                                                 
---- | ---
-[EnumerableConditionals](Foundation.Collections.Generic/EnumerableConditionals.md) | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
-[EnumerableEvents](Foundation.Collections.Generic/EnumerableEvents.md) | Extends `IEnumerable<T>` with ***LINQ*** like events.
-[RangeExtensions](Foundation.Collections.Generic/EnumerableEx.md) | Extends `System.Range`.
-[EnumerableExtensions](Foundation.Collections.Generic/EnumerableExtensions.md) | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
-[EnumerableTransformations](Foundation.Collections.Generic/EnumerableTransformations.md) | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
-
+## Extensions
 Extensions | Description                                                 
 --- | ---
 [EnumerableConditionals](Foundation.Collections.Generic/EnumerableConditionals.md) | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
