@@ -1,2 +1,2 @@
-[[Foundation]]
-[[Foundation.Collections.Generic]]
+- [[Foundation]]
+- [[Foundation.Collections.Generic]]
