@@ -351,7 +351,7 @@ var removed = Fused.Value(false).BlowIfChanged(); // IsBlown == false
 
 foreach(var number in [11, 32, 53, 64])
 {
-  removed.Value = numbers.Remove(number); // once the value changes it gets immutable.
+    removed.Value = numbers.Remove(number); // once the value changes it gets immutable.
 }
 
 // removed: Value == true; IsBlown == true
@@ -371,7 +371,7 @@ var hashCode = HashCode.FromHashCode(hashcode1, hashcode2, ...);
 var hashCode = HashCode.FromObject(obj1, obj2, ...);
 
 // example 3
-var hashCode = HashCode.CreateBuilder();
+var hashCode = HashCode.CreateBuilder()
                        .AddObject(obj1, obj2, ...)
                        .AddHashCode(hc1, hc2, ...)
                        .AddObjects(objects)         // list of objects
@@ -561,21 +561,21 @@ This is a named identifier. The name and value are used for equality and compari
 This class represents disjoint alternatives of types. Types are mutually exclusive. Just one of the types is set.
 
 - **implicit cast**
-- 
+
 ```csharp
 // example
-
-method(2)
-method("test");
 
 void method(OneOf<int, string> oneOf) // value can be int or string.
 {
   ...
 }
+
+method(2)
+method("test");
 ```
 
 - **Either**
-  Calls the selected type.
+  Calls the lambda with the selected type and returns the transformed type.
 
 ```csharp
 // example
@@ -607,9 +607,9 @@ var value = oneOf.Either(n => (double)n,        // transform to double
     var oneOf = new OneOf<int, string, double>("myValue");
     var value = "";
 
-    oneOf.Invoke((int _) => value = "int");       // returns: false
-    oneOf.Invoke((string s) => value = s);        // returns: true
-    oneOf.Invoke((double _) => value = "double"); // returns: false
+    oneOf.Invoke((int _) => value = "int");       // is not executed and returns: false
+    oneOf.Invoke((string s) => value = s);        // is executed and returns: true
+    oneOf.Invoke((double _) => value = "double"); // is not executed and returns: false
 }
 
 // example 3
@@ -644,7 +644,6 @@ var oneOf = new OneOf<int, string, double>("myValue");
 var isInt = oneOf.IsOfType<int>();       // isInt == false;
 var isString = oneOf.IsOfType<string>(); // isString == true
 var isDouble = oneOf.IsOfType<double>(); // isDouble == false;
-
 var isDate = oneOf.IsOfType<DateOnly>(); // isDate == false;
 ```
 
@@ -667,7 +666,7 @@ var type = oneOf.SelectedType; // type == typeof(string)
 
 var oneOf = new OneOf<int, string>("orange");
 
-var hasState = oneOf.TryGet(out string? fruit) // oneOf == "orange"
+var hasState = oneOf.TryGet(out string? fruit) // fruit == "orange"
                                                // hasState == true
 ```
 ## Option{T}
