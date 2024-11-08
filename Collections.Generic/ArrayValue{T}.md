@@ -1,4 +1,4 @@
-# ArrayValue<T>
+# ArrayValue{T}
 
 ArrayValue is an immutable array that acts like a value. ArrayValue compares each element and their position on `Equals`.
 `GetHashCode` considers all elements and their positions. This enables the comparison of two arrays.
