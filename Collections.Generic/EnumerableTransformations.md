@@ -149,7 +149,7 @@ Normalizes a one to many collection (**n : m** => relationship) to one to one (*
 
 ## ToOptions{T, TResult}
 
-Transforms items from T to `Option<TResult>`. If T could not transformed to TResult a `Option.None` is returned. See also [[#Option{T}]].
+Transforms items from T to `Option<TResult>`. If T could not transformed to TResult a `Option.None` is returned. See also [Option{T}](https://github.com/MarkusRaufer/Foundation/wiki/Foundation#Option{T}).
 ## ToOrdinals
 
 Transforms items to a list of [[Ordinal]]. Which are tuples containing the ordinal position an value.
