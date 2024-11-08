@@ -17,13 +17,13 @@ var map = new MultiMap<string, int>();
 
 map.Add("even", 2);
 map.Add("even", 4);
-map.Add("odd", 1);
-map.Add("odd", 3);
+map.Add("odd",  1);
+map.Add("odd",  3);
 
 // map contains:
 {
     { "even", [2, 4] },
-    { "odd", [1, 3] },
+    { "odd",  [1, 3] },
 }
 ```
 
