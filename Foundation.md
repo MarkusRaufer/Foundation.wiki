@@ -6,7 +6,7 @@ This contains types which correspond to the .NET namespace `System`.
 
 Some examples:
 
-[[TOC]]
+[[_TOC_]]
 
 ## BitConverterExt
 
