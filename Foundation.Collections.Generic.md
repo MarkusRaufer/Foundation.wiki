@@ -20,7 +20,7 @@ Collections with the postfix `Value` act like a value object in `DDD` (domain-dr
 
 Lists | Description                                                 
 ----------- | -----------
-[ArrayValue{T}](Foundation.Collections.Generic/ArrayValue.md) | Immutable array that compares each element on `Equals`.
+[[ArrayValue{T}]] | Immutable array that compares each element on `Equals`.
 CollectionValue{T} | Immutable, unordered collection that compares each element on `Equals`. The position is ignored.
 CountedHashSet{T} | HashSet that counts all equal items added. If same item is added again the counter is incremented.
 EquatableCollection{T} | unordered collection considers the equality of all elements on `Equals`.
@@ -50,12 +50,12 @@ HashMapValue{TKey, TValue} | This is an immutable `HashMap`. Using `Equals` cons
 Extensions | Description                                                 
 --- | ---
 [[EnumerableConditionals]] | Extends `IEnumerable<T>` with ***LINQ*** like conditionals functions.
-[EnumerableEvents](Foundation.Collections.Generic/EnumerableEvents.md) | Extends `IEnumerable<T>` with ***LINQ*** like events.
-[RangeExtensions](Foundation.Collections.Generic/EnumerableEx.md) | Extends `System.Range`.
-[EnumerableExtensions](Foundation.Collections.Generic/EnumerableExtensions.md) | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
-[EnumerableTransformations](Foundation.Collections.Generic/EnumerableTransformations.md) | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
+[[EnumerableEvents]] | Extends `IEnumerable<T>` with ***LINQ*** like events.
+[[RangeExtensions]] | Extends `System.Range`.
+[[EnumerableExtensions]] | Extends `IEnumerable<T>` with ***LINQ*** like functionalities.
+[[EnumerableTransformations]] | Extends `IEnumerable<T>` with ***LINQ*** like transformations.
 
 ## Types
 Types | Description
 ----- | -----------
-[Ordinal](Foundation.Collections.Generic/Ordinal.md) | Represents a value with an ordinal position of a list.
+[[Ordinal]] | Represents a value with an ordinal position of a list.
