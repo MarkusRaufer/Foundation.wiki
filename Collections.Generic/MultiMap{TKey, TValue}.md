@@ -22,7 +22,7 @@ map.Add("odd", 3);
 
 // map contains:
 {
-    { "even, [2, 4] },
+    { "even", [2, 4] },
     { "odd", [1, 3] },
 }
 ```
@@ -109,8 +109,8 @@ var keyValues = map.ToArray();
 
 //keyValues contains:
 [
-    { "even, 2 },
-    { "even, 4 },
+    { "even", 2 },
+    { "even", 4 },
     { "odd", 1 },
     { "odd", 3 },
 ]
