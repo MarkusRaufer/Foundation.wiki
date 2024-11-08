@@ -1,4 +1,4 @@
-<img style="width: 25%; float: right" src="foundation_logo_colored.png"/>
+<img style="width: 200; float: right" src="foundation_logo_colored.png" alt="Logo"/>
 
 # Foundation
 
