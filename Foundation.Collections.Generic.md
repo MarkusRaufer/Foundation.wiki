@@ -24,13 +24,13 @@ Lists | Description
 CollectionValue{T} | Immutable, unordered collection that compares each element on `Equals`. The position is ignored.
 CountedHashSet{T} | HashSet that counts all equal items added. If same item is added again the counter is incremented.
 EquatableCollection{T} | unordered collection considers the equality of all elements on `Equals`.
-[EquatableHashSet{T}](Foundation.Collections.Generic/EquatableHashSet.md) | This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
+[[EquatableHashSet{T}]] | This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
 EquatableList{T} | This list considers the equality of all elements and their positions.
 HashSetValue{T} | Immutable unordered collection that includes only unique values and considers the equality and number of all elements `Equals`.
-[ListValue{T}](Foundation.Collections.Generic/ListValue.md) | Immutable list that compares each element and its position on `Equals`.
-[NonEmptyArrayValue{T}](Foundation.Collections.Genericc/NonEmptyArrayValue.md)  | Immutable array that cannot be empty.
+[[ListValue{T}]] | Immutable list that compares each element and its position on `Equals`.
+[[NonEmptyArrayValue{T}]] | Immutable array that cannot be empty.
 NonEmptyCollectionValue{T} | Immutable unordered collection that considers the equality of each element on `Equals`.
-[NonEmptySetValue{T}](Foundation.Collections.Generic/NonEmptyUniqueValues.md) | Same as `HashSetValue` but throws an exception if trying to create an empty one. 
+[[NonEmptySetValue{T}]] | Same as `HashSetValue` but throws an exception if trying to create an empty one. 
 SortedList{T} | A sorted list implementation that supports duplicates.
 SortedSetX{T} | A sorted set that can be filtered by a lambda expression.
 
@@ -38,13 +38,13 @@ SortedSetX{T} | A sorted set that can be filtered by a lambda expression.
 
 Dictionaries | Description                                                 
 ----------- | -----------
-[DictionaryValue{TKey, TValue}](Foundation.Collections.Generic/dictionary-value.md) | Immutable dictionary that compares each element on `Equals`.
+[[DictionaryValue{TKey, TValue}]] | Immutable dictionary that compares each element on `Equals`.
 EquatableDictionary{TKey, TValue} | This dictionary considers the equality of all keys and values `Equals`. The position of the elements are ignored.
 FixedKeysDictionary{TKey, TValue} | Dictionary with immutable keys.
 HashMap{TKey, TValue} | This dictionary has unique keys and values. Each key and each value exist only once.
 HashMapValue{TKey, TValue} | This is an immutable `HashMap`. Using `Equals` considers the equality of all keys and values.
-[MultiMap{TKey, TValue}](Foundation.Collections.Generic/MultiValueMap.md) | Dictionary that supports multiple values per key.
-[NonEmptyDictionaryValue{TKey, TValue}](Foundation.Collections.Generic/non-empty-dictionary-value.md) | Immutable dictionary that cannot be empty.
+[[MultiMap{TKey, TValue}]] | Dictionary that supports multiple values per key.
+[[NonEmptyDictionaryValue{TKey, TValue}]] | Immutable dictionary that cannot be empty.
 
 ## Extensions
 Extensions | Description                                                 
