@@ -244,10 +244,7 @@ Unsubscribes all subscribers.
 Publishes changes to the subscribers.
 
 - **Subscribe**
-Subscribers can subscribe to the event. On Calling `Subscribe` you get an IDisposable. If the subscriber calls `Dispose()` he atuomatically unsubscribes from event.
-
-- **Unsubscribe**
-Subscribers can unsubscribed of the event.
+Subscribers can subscribe to the event. On Calling `Subscribe` you get an `IDisposable`. The subscriber can call `Dispose()` to unsubscribe from the event.
 
 ```csharp
 
