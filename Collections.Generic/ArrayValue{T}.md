@@ -6,6 +6,11 @@ ArrayValue is an immutable array that acts like a value. ArrayValue compares eac
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [ArrayValue{T}](#arrayvaluet)
+  - [Constructor](#constructor)
+  - [Equals](#equals)
+  - [GetHashCode](#gethashcode)
+
 ## Constructor
 
 ```csharp

@@ -5,6 +5,13 @@ This is an immutable dictionary that enables the comparison of two dictionaries.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [DictionaryValue{TKey, TValue}](#dictionaryvaluetkey-tvalue)
+  - [Constructor](#constructor)
+  - [Equals](#equals)
+  - [GetHashCode](#gethashcode)
+  - [New](#new)
+
+
 ## Constructor
 
 ```csharp

@@ -5,6 +5,26 @@ Represents a `ICollection<T>` and a `IReadOnlyList<T>` that is sorted by its val
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [SortedList{T}](#sortedlistt)
+  - [Constructor](#constructor)
+  - [Item\[int index\]](#itemint-index)
+  - [Add](#add)
+- [BinarySearch](#binarysearch)
+- [Find](#find)
+- [FindAll](#findall)
+- [FindIndex](#findindex)
+- [FindLast](#findlast)
+- [FindLastIndex](#findlastindex)
+- [GetRange](#getrange)
+- [GetViewBetween](#getviewbetween)
+  - [lowerValue](#lowervalue)
+  - [upperValue](#uppervalue)
+- [IndexOf](#indexof)
+- [LastIndexOf](#lastindexof)
+- [Reverse](#reverse)
+- [TrimExcess](#trimexcess)
+- [TrueForAll](#trueforall)
+
 ## Constructor
 
 ```csharp
@@ -17,7 +37,7 @@ var list1 = new SortedList<int> { 1, 3, 7, 9 };
 var list2 = new SortedList<int>(capacity: 10);
 ```
 
-## Item[Int32] 
+## Item[int index] 
 
 Gets the element at the specified index.
 
@@ -32,8 +52,9 @@ var list = new SortedList<int>();
 list.Add(3);
 list.Add(2);
 list.Add(1);
+list.Add(2);
 
-// list == [1, 2, 3]
+// list == [1, 2, 2, 3]
 ```
 
 # BinarySearch

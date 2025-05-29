@@ -6,6 +6,11 @@ Immutable unordered HashSet that considers the equality of all elements.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [EquatableHashSet{T}](#equatablehashsett)
+  - [Constructor](#constructor)
+  - [Equals](#equals)
+  - [GetHashCode](#gethashcode)
+
 ## Constructor
 
 ```csharp

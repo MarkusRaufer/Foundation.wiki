@@ -21,10 +21,12 @@ Collections with the postfix `Value` act like a value object in `DDD` (domain-dr
 Lists | Description                                                 
 ----------- | -----------
 [[ArrayValue{T}]] | Immutable array that compares each element on `Equals`.
+[[CircularArray{T}]] | A circular array with a fixed size. If capacity reached older elements will be overwritten.
 CollectionValue{T} | Immutable, unordered collection that compares each element on `Equals`. The position is ignored.
 CountedHashSet{T} | HashSet that counts all equal items added. If same item is added again the counter is incremented.
-EquatableCollection{T} | unordered collection considers the equality of all elements on `Equals`.
-[[EquatableHashSet{T}]] | This hash set considers the equality of all elements `Equals`. The position of the elements are ignored.
+EquatableCollection{T} | unordered collection compares all elements on `Equals`.
+EquatableDictionary{TKey, TValue} | A dictionary that compares all keys and values on `Equals`.
+[[EquatableHashSet{T}]] | This hash set that compares all elements on `Equals`. The position of the elements are ignored.
 EquatableList{T} | This list considers the equality of all elements and their positions.
 HashSetValue{T} | Immutable unordered collection that includes only unique values and considers the equality and number of all elements `Equals`.
 [[ListValue{T}]] | Immutable list that compares each element and its position on `Equals`.

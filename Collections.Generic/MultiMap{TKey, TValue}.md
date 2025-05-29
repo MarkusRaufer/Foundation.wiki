@@ -5,6 +5,24 @@ Dictionary that supports multiple values per key.
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [MultiMap{TKey, TValue}](#multimaptkey-tvalue)
+  - [Add](#add)
+  - [Constructor](#constructor)
+  - [Contains](#contains)
+  - [ContainsValue](#containsvalue)
+  - [Count](#count)
+  - [GetEnumerator](#getenumerator)
+  - [GetFlattenedKeyValues](#getflattenedkeyvalues)
+  - [GetFlattenedValues](#getflattenedvalues)
+  - [GetKeys](#getkeys)
+  - [GetKeyValues](#getkeyvalues)
+  - [GetValues](#getvalues)
+  - [GetValuesCount(TKey key)](#getvaluescounttkey-key)
+  - [KeyCount](#keycount)
+  - [Remove(TKey key)](#removetkey-key)
+  - [RemoveValue(TValue value)](#removevaluetvalue-value)
+  - [TryGetValues](#trygetvalues)
+
 ## Add
 
 Adds a `KeyValuePair<TKey, TValue>`. The value is added to the value list of the key.

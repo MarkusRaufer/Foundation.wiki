@@ -10,6 +10,7 @@ This contains types which correspond to the .NET namespace `System`.
   - [Countable](#countable)
   - [DateOnly Extensions](#dateonly-extensions)
   - [DateTime Extensions](#datetime-extensions)
+  - [DateTimeHelper](#datetimehelper)
   - [DateTimeOffset Extensions](#datetimeoffset-extensions)
   - [Decimal Extensions](#decimal-extensions)
   - [Disposable](#disposable)
@@ -81,8 +82,7 @@ Converts the ***ByteString*** to a Base64 encoded string.
 
 ## Countable
 
-Adds a counter to an object and makes that object countable.
-
+A decorator to make an object countable.
 - **Count**
 The value of the counter.
 
@@ -138,6 +138,19 @@ Extends `DateTime` type.
 - **TruncateMinutes**
 - **TruncateMilliseconds**
 - **TruncateSeconds**
+
+## DateTimeHelper
+
+Includes some convertion methods.
+
+- **CreateTime**
+- **GetDaysOfYear**
+- **Max(DateTime lhs, DateTime rhs)**
+- **Max(DateTimeOffset lhs, DateTimeOffset rhs)**
+- **Min(DateTime lhs, DateTime rhs)**
+- **Min(DateTimeOffset lhs, DateTimeOffset rhs)**
+- **Now(DateTimeKind kind)**
+- **TryParseFromIso8601**
 
 ## DateTimeOffset Extensions
 
