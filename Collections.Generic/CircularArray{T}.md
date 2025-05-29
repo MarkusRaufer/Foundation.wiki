@@ -7,7 +7,10 @@ This array allows the use of internal indices, which makes it possible to synchr
 **Definition**
 Namespace: Foundation.Collections.Generic
 
-
+- [CircularArray{T}](#circulararrayt)
+  - [Add](#add)
+  - [Indexer](#indexer)
+  - [New](#new)
 
 ## Add
 
