@@ -6,6 +6,11 @@ This list acts like `List` but compares each element on `Equals`. That enables t
 **Definition**
 Namespace: Foundation.Collections.Generic
 
+- [ListValue{T}](#listvaluet)
+  - [Constructor](#constructor)
+  - [Equals](#equals)
+  - [GetHashCode](#gethashcode)
+
 ## Constructor
 
 ```csharp

@@ -21,7 +21,7 @@ Collections with the postfix `Value` act like a value object in `DDD` (domain-dr
 Lists | Description                                                 
 ----------- | -----------
 [[ArrayValue{T}]] | Immutable array that compares each element on `Equals`.
-[[CircularArray{T}]] | A circular array with a fixed size. If capacity reached older elements will be overwritten.
+[[CircularArray{T}]] | A circular array with a fixed size. If capacity reached, older elements will be overwritten.
 CollectionValue{T} | Immutable, unordered collection that compares each element on `Equals`. The position is ignored.
 CountedHashSet{T} | HashSet that counts all equal items added. If same item is added again the counter is incremented.
 EquatableCollection{T} | unordered collection compares all elements on `Equals`.
